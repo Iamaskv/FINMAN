@@ -1,0 +1,3502 @@
+[
+  {
+    "title": "Patel Works",
+    "date": "2026-04-05",
+    "amount": 191.32,
+    "isDeposit": true,
+    "category": "Freelance Income"
+  },
+  {
+    "title": "Aditya Mirza",
+    "date": "2026-04-05",
+    "amount": 164.01,
+    "isDeposit": true,
+    "category": "Food & Dining"
+  },
+  {
+    "title": "Rohan Chopra",
+    "date": "2026-04-05",
+    "amount": 621.58,
+    "isDeposit": true,
+    "category": "Food & Dining"
+  },
+  {
+    "title": "Dhruv Doshi",
+    "date": "2026-04-05",
+    "amount": 1957.45,
+    "isDeposit": false,
+    "category": "Bills & Utilities"
+  },
+  {
+    "title": "Ananya Birla",
+    "date": "2026-04-04",
+    "amount": 575.58,
+    "isDeposit": false,
+    "category": "Bills & Utilities"
+  },
+  {
+    "title": "Swati Pandey",
+    "date": "2026-04-04",
+    "amount": 787.87,
+    "isDeposit": true,
+    "category": "Salary"
+  },
+  {
+    "title": "Kabir Das",
+    "date": "2026-04-04",
+    "amount": 887.32,
+    "isDeposit": false,
+    "category": "Salary"
+  },
+  {
+    "title": "Vishal Chopra",
+    "date": "2026-04-04",
+    "amount": 1382.57,
+    "isDeposit": true,
+    "category": "Bills & Utilities"
+  },
+  {
+    "title": "Gupta Suppliers",
+    "date": "2026-04-04",
+    "amount": 2332.45,
+    "isDeposit": true,
+    "category": "Bills & Utilities"
+  },
+  {
+    "title": "Rohan Nair",
+    "date": "2026-04-04",
+    "amount": 1506.88,
+    "isDeposit": true,
+    "category": "Food & Dining"
+  },
+  {
+    "title": "Simran Reddy",
+    "date": "2026-04-03",
+    "amount": 29.75,
+    "isDeposit": false,
+    "category": "Subscriptions"
+  },
+  {
+    "title": "Krishnan Pharmacy",
+    "date": "2026-04-03",
+    "amount": 173.15,
+    "isDeposit": true,
+    "category": "Salary"
+  },
+  {
+    "title": "Wadia Motors",
+    "date": "2026-04-03",
+    "amount": 408.88,
+    "isDeposit": true,
+    "category": "Food & Dining"
+  },
+  {
+    "title": "Khanna Pharmacy",
+    "date": "2026-04-03",
+    "amount": 1946.83,
+    "isDeposit": true,
+    "category": "Transport"
+  },
+  {
+    "title": "Tata Works",
+    "date": "2026-04-03",
+    "amount": 770.25,
+    "isDeposit": true,
+    "category": "Shopping"
+  },
+  {
+    "title": "Joshi Exports",
+    "date": "2026-04-03",
+    "amount": 1020.96,
+    "isDeposit": false,
+    "category": "Salary"
+  },
+  {
+    "title": "Rohan Kumar",
+    "date": "2026-04-03",
+    "amount": 1359.96,
+    "isDeposit": true,
+    "category": "Salary"
+  },
+  {
+    "title": "Arjun Ghosh",
+    "date": "2026-04-02",
+    "amount": 2438.42,
+    "isDeposit": true,
+    "category": "Shopping"
+  },
+  {
+    "title": "Mehta Medical",
+    "date": "2026-04-02",
+    "amount": 889.67,
+    "isDeposit": true,
+    "category": "Food & Dining"
+  },
+  {
+    "title": "Rohan Godrej",
+    "date": "2026-04-02",
+    "amount": 708.74,
+    "isDeposit": true,
+    "category": "Entertainment"
+  },
+  {
+    "title": "Flipkart",
+    "date": "2026-04-02",
+    "amount": 2529.19,
+    "isDeposit": true,
+    "category": "Food & Dining"
+  },
+  {
+    "title": "HCL Store",
+    "date": "2026-04-02",
+    "amount": 338.52,
+    "isDeposit": true,
+    "category": "Bills & Utilities"
+  },
+  {
+    "title": "Sethi Distributors",
+    "date": "2026-04-02",
+    "amount": 2538.35,
+    "isDeposit": false,
+    "category": "Shopping"
+  },
+  {
+    "title": "Manpreet Oberoi",
+    "date": "2026-04-01",
+    "amount": 1696.76,
+    "isDeposit": false,
+    "category": "Education"
+  },
+  {
+    "title": "Rohan Siddiqui",
+    "date": "2026-04-01",
+    "amount": 2092.31,
+    "isDeposit": false,
+    "category": "Travel"
+  },
+  {
+    "title": "Snapdeal",
+    "date": "2026-04-01",
+    "amount": 2401.68,
+    "isDeposit": true,
+    "category": "Investments"
+  },
+  {
+    "title": "Meesho",
+    "date": "2026-04-01",
+    "amount": 394.45,
+    "isDeposit": true,
+    "category": "Transport"
+  },
+  {
+    "title": "Google Pay",
+    "date": "2026-04-01",
+    "amount": 1211.85,
+    "isDeposit": true,
+    "category": "Health & Medical"
+  },
+  {
+    "title": "Meera Oberoi",
+    "date": "2026-03-31",
+    "amount": 45.38,
+    "isDeposit": true,
+    "category": "Food & Dining"
+  },
+  {
+    "title": "MakeMyTrip",
+    "date": "2026-03-31",
+    "amount": 795.04,
+    "isDeposit": true,
+    "category": "Transport"
+  },
+  {
+    "title": "More Supermarket",
+    "date": "2026-03-31",
+    "amount": 1849.51,
+    "isDeposit": true,
+    "category": "Food & Dining"
+  },
+  {
+    "title": "Vivaan Wadia",
+    "date": "2026-03-31",
+    "amount": 1637.87,
+    "isDeposit": true,
+    "category": "Food & Dining"
+  },
+  {
+    "title": "Reyansh Khanna",
+    "date": "2026-03-31",
+    "amount": 2817.26,
+    "isDeposit": true,
+    "category": "Shopping"
+  },
+  {
+    "title": "Mehta Store",
+    "date": "2026-03-31",
+    "amount": 792.45,
+    "isDeposit": false,
+    "category": "Food & Dining"
+  },
+  {
+    "title": "Jaspreet Pillai",
+    "date": "2026-03-31",
+    "amount": 2706.64,
+    "isDeposit": false,
+    "category": "Entertainment"
+  },
+  {
+    "title": "Manpreet Singh",
+    "date": "2026-03-31",
+    "amount": 130.48,
+    "isDeposit": false,
+    "category": "Subscriptions"
+  },
+  {
+    "title": "Royal Hardware",
+    "date": "2026-03-31",
+    "amount": 2890.52,
+    "isDeposit": true,
+    "category": "Salary"
+  },
+  {
+    "title": "BookMyShow",
+    "date": "2026-03-30",
+    "amount": 518.45,
+    "isDeposit": false,
+    "category": "Freelance Income"
+  },
+  {
+    "title": "Bharat Gas",
+    "date": "2026-03-30",
+    "amount": 215.92,
+    "isDeposit": true,
+    "category": "Health & Medical"
+  },
+  {
+    "title": "Varun Ansari",
+    "date": "2026-03-30",
+    "amount": 2427.53,
+    "isDeposit": true,
+    "category": "Health & Medical"
+  },
+  {
+    "title": "HP Petrol Pump",
+    "date": "2026-03-30",
+    "amount": 990.39,
+    "isDeposit": true,
+    "category": "Bills & Utilities"
+  },
+  {
+    "title": "Wipro Works",
+    "date": "2026-03-29",
+    "amount": 2728.23,
+    "isDeposit": false,
+    "category": "Education"
+  },
+  {
+    "title": "Sri Mart",
+    "date": "2026-03-29",
+    "amount": 1365.24,
+    "isDeposit": true,
+    "category": "Rent"
+  },
+  {
+    "title": "Nisha Tiwari",
+    "date": "2026-03-29",
+    "amount": 2571.53,
+    "isDeposit": true,
+    "category": "Salary"
+  },
+  {
+    "title": "Gupta Mart",
+    "date": "2026-03-29",
+    "amount": 1709.89,
+    "isDeposit": true,
+    "category": "Bills & Utilities"
+  },
+  {
+    "title": "Shaurya Ansari",
+    "date": "2026-03-29",
+    "amount": 1121.69,
+    "isDeposit": false,
+    "category": "Bills & Utilities"
+  },
+  {
+    "title": "IRCTC",
+    "date": "2026-03-29",
+    "amount": 1033.06,
+    "isDeposit": true,
+    "category": "Travel"
+  },
+  {
+    "title": "Golden Consultancy",
+    "date": "2026-03-29",
+    "amount": 271.75,
+    "isDeposit": false,
+    "category": "Salary"
+  },
+  {
+    "title": "Jio Recharge",
+    "date": "2026-03-29",
+    "amount": 2607.41,
+    "isDeposit": false,
+    "category": "Food & Dining"
+  },
+  {
+    "title": "Aditya Banerjee",
+    "date": "2026-03-28",
+    "amount": 1190.64,
+    "isDeposit": false,
+    "category": "Entertainment"
+  },
+  {
+    "title": "Wipro Works",
+    "date": "2026-03-28",
+    "amount": 2830.37,
+    "isDeposit": true,
+    "category": "Bills & Utilities"
+  },
+  {
+    "title": "Gurpreet Bajaj",
+    "date": "2026-03-28",
+    "amount": 175.43,
+    "isDeposit": true,
+    "category": "Health & Medical"
+  },
+  {
+    "title": "Desai Bazaar",
+    "date": "2026-03-28",
+    "amount": 2068.51,
+    "isDeposit": true,
+    "category": "Bills & Utilities"
+  },
+  {
+    "title": "Chaudhary Industries",
+    "date": "2026-03-28",
+    "amount": 2523.19,
+    "isDeposit": true,
+    "category": "Health & Medical"
+  },
+  {
+    "title": "Navneet Chauhan",
+    "date": "2026-03-28",
+    "amount": 1567.1,
+    "isDeposit": true,
+    "category": "Travel"
+  },
+  {
+    "title": "Nair Enterprises",
+    "date": "2026-03-28",
+    "amount": 2844.51,
+    "isDeposit": true,
+    "category": "Health & Medical"
+  },
+  {
+    "title": "BookMyShow",
+    "date": "2026-03-27",
+    "amount": 676.55,
+    "isDeposit": false,
+    "category": "Food & Dining"
+  },
+  {
+    "title": "Infosys Jewellers",
+    "date": "2026-03-27",
+    "amount": 1816.92,
+    "isDeposit": true,
+    "category": "Freelance Income"
+  },
+  {
+    "title": "IRCTC",
+    "date": "2026-03-27",
+    "amount": 2829.3,
+    "isDeposit": false,
+    "category": "Subscriptions"
+  },
+  {
+    "title": "Indane Gas",
+    "date": "2026-03-27",
+    "amount": 1686.61,
+    "isDeposit": true,
+    "category": "Education"
+  },
+  {
+    "title": "Krishnan Works",
+    "date": "2026-03-27",
+    "amount": 1048.3,
+    "isDeposit": true,
+    "category": "Bills & Utilities"
+  },
+  {
+    "title": "Reliance Electronics",
+    "date": "2026-03-27",
+    "amount": 338.55,
+    "isDeposit": true,
+    "category": "Food & Dining"
+  },
+  {
+    "title": "Ola",
+    "date": "2026-03-27",
+    "amount": 1525.73,
+    "isDeposit": true,
+    "category": "Food & Dining"
+  },
+  {
+    "title": "Doshi Textiles",
+    "date": "2026-03-26",
+    "amount": 2073.14,
+    "isDeposit": true,
+    "category": "Transport"
+  },
+  {
+    "title": "Sai Solutions",
+    "date": "2026-03-26",
+    "amount": 2147.31,
+    "isDeposit": true,
+    "category": "Salary"
+  },
+  {
+    "title": "Reliance Fresh",
+    "date": "2026-03-26",
+    "amount": 1069.9,
+    "isDeposit": true,
+    "category": "Salary"
+  },
+  {
+    "title": "Dinesh Bose",
+    "date": "2026-03-26",
+    "amount": 1367.41,
+    "isDeposit": true,
+    "category": "Salary"
+  },
+  {
+    "title": "Star Travels",
+    "date": "2026-03-26",
+    "amount": 260.86,
+    "isDeposit": true,
+    "category": "Health & Medical"
+  },
+  {
+    "title": "Sunita Jain",
+    "date": "2026-03-26",
+    "amount": 1446.93,
+    "isDeposit": true,
+    "category": "Food & Dining"
+  },
+  {
+    "title": "D-Mart",
+    "date": "2026-03-26",
+    "amount": 664.8,
+    "isDeposit": true,
+    "category": "Food & Dining"
+  },
+  {
+    "title": "Indian Oil",
+    "date": "2026-03-25",
+    "amount": 2741.18,
+    "isDeposit": false,
+    "category": "Bills & Utilities"
+  },
+  {
+    "title": "BookMyShow",
+    "date": "2026-03-25",
+    "amount": 2800.85,
+    "isDeposit": false,
+    "category": "Food & Dining"
+  },
+  {
+    "title": "Mukherjee Pvt Ltd",
+    "date": "2026-03-25",
+    "amount": 1544.98,
+    "isDeposit": false,
+    "category": "Health & Medical"
+  },
+  {
+    "title": "Das Pharmacy",
+    "date": "2026-03-25",
+    "amount": 2909.69,
+    "isDeposit": true,
+    "category": "Bills & Utilities"
+  },
+  {
+    "title": "Jain Suppliers",
+    "date": "2026-03-25",
+    "amount": 2719.58,
+    "isDeposit": false,
+    "category": "Salary"
+  },
+  {
+    "title": "Kavya Chatterjee",
+    "date": "2026-03-25",
+    "amount": 2097.03,
+    "isDeposit": true,
+    "category": "Food & Dining"
+  },
+  {
+    "title": "Bhatia Medical",
+    "date": "2026-03-25",
+    "amount": 1919,
+    "isDeposit": true,
+    "category": "Food & Dining"
+  },
+  {
+    "title": "Priya Mishra",
+    "date": "2026-03-25",
+    "amount": 807.47,
+    "isDeposit": false,
+    "category": "Education"
+  },
+  {
+    "title": "Dinesh Verma",
+    "date": "2026-03-24",
+    "amount": 1286.68,
+    "isDeposit": true,
+    "category": "Bills & Utilities"
+  },
+  {
+    "title": "HDFC Bank",
+    "date": "2026-03-24",
+    "amount": 73.7,
+    "isDeposit": false,
+    "category": "Freelance Income"
+  },
+  {
+    "title": "Qureshi Hardware",
+    "date": "2026-03-24",
+    "amount": 877.71,
+    "isDeposit": true,
+    "category": "Food & Dining"
+  },
+  {
+    "title": "National Finance",
+    "date": "2026-03-24",
+    "amount": 1646.67,
+    "isDeposit": true,
+    "category": "Health & Medical"
+  },
+  {
+    "title": "Star Health Insurance",
+    "date": "2026-03-24",
+    "amount": 2569.95,
+    "isDeposit": true,
+    "category": "Insurance"
+  },
+  {
+    "title": "Das Medical",
+    "date": "2026-03-23",
+    "amount": 2167.39,
+    "isDeposit": true,
+    "category": "Shopping"
+  },
+  {
+    "title": "Ayaan Joshi",
+    "date": "2026-03-23",
+    "amount": 2591.62,
+    "isDeposit": true,
+    "category": "Shopping"
+  },
+  {
+    "title": "Shanti Chatterjee",
+    "date": "2026-03-23",
+    "amount": 1871.5,
+    "isDeposit": false,
+    "category": "Food & Dining"
+  },
+  {
+    "title": "Shree Jewellers",
+    "date": "2026-03-23",
+    "amount": 2901.79,
+    "isDeposit": false,
+    "category": "Salary"
+  },
+  {
+    "title": "Om Agency",
+    "date": "2026-03-23",
+    "amount": 226.64,
+    "isDeposit": true,
+    "category": "Food & Dining"
+  },
+  {
+    "title": "Varun Das",
+    "date": "2026-03-23",
+    "amount": 1559.6,
+    "isDeposit": false,
+    "category": "Food & Dining"
+  },
+  {
+    "title": "Pranav Birla",
+    "date": "2026-03-22",
+    "amount": 2260.68,
+    "isDeposit": true,
+    "category": "Shopping"
+  },
+  {
+    "title": "Star Health Insurance",
+    "date": "2026-03-22",
+    "amount": 2538.91,
+    "isDeposit": true,
+    "category": "Travel"
+  },
+  {
+    "title": "Parveen Wadia",
+    "date": "2026-03-22",
+    "amount": 2598.49,
+    "isDeposit": false,
+    "category": "Bills & Utilities"
+  },
+  {
+    "title": "Sri Mart",
+    "date": "2026-03-22",
+    "amount": 1625.64,
+    "isDeposit": true,
+    "category": "Food & Dining"
+  },
+  {
+    "title": "Advaith Khanna",
+    "date": "2026-03-21",
+    "amount": 858.18,
+    "isDeposit": true,
+    "category": "Transport"
+  },
+  {
+    "title": "Reliance Fresh",
+    "date": "2026-03-21",
+    "amount": 962.35,
+    "isDeposit": true,
+    "category": "Education"
+  },
+  {
+    "title": "Priya Wadia",
+    "date": "2026-03-21",
+    "amount": 1276.84,
+    "isDeposit": false,
+    "category": "Food & Dining"
+  },
+  {
+    "title": "Harpreet Qureshi",
+    "date": "2026-03-21",
+    "amount": 1900.6,
+    "isDeposit": true,
+    "category": "Food & Dining"
+  },
+  {
+    "title": "Star Automobiles",
+    "date": "2026-03-21",
+    "amount": 689.62,
+    "isDeposit": true,
+    "category": "Food & Dining"
+  },
+  {
+    "title": "Sethi Jewellers",
+    "date": "2026-03-20",
+    "amount": 67.26,
+    "isDeposit": false,
+    "category": "Food & Dining"
+  },
+  {
+    "title": "BookMyShow",
+    "date": "2026-03-20",
+    "amount": 2157.67,
+    "isDeposit": true,
+    "category": "Rent"
+  },
+  {
+    "title": "Riya Chopra",
+    "date": "2026-03-20",
+    "amount": 1892.58,
+    "isDeposit": true,
+    "category": "Shopping"
+  },
+  {
+    "title": "Priya Naidu",
+    "date": "2026-03-20",
+    "amount": 1813.76,
+    "isDeposit": true,
+    "category": "Travel"
+  },
+  {
+    "title": "Amit Chauhan",
+    "date": "2026-03-20",
+    "amount": 2664.56,
+    "isDeposit": true,
+    "category": "Insurance"
+  },
+  {
+    "title": "Zomato",
+    "date": "2026-03-20",
+    "amount": 2156.04,
+    "isDeposit": false,
+    "category": "Bills & Utilities"
+  },
+  {
+    "title": "Agarwal Solutions",
+    "date": "2026-03-20",
+    "amount": 438.33,
+    "isDeposit": false,
+    "category": "Bills & Utilities"
+  },
+  {
+    "title": "Gurpreet Khanna",
+    "date": "2026-03-19",
+    "amount": 1648.04,
+    "isDeposit": true,
+    "category": "Shopping"
+  },
+  {
+    "title": "Oberoi & Sons",
+    "date": "2026-03-19",
+    "amount": 1556.36,
+    "isDeposit": true,
+    "category": "Travel"
+  },
+  {
+    "title": "Bharat Gas",
+    "date": "2026-03-19",
+    "amount": 979.85,
+    "isDeposit": true,
+    "category": "Bills & Utilities"
+  },
+  {
+    "title": "MakeMyTrip",
+    "date": "2026-03-18",
+    "amount": 2444.67,
+    "isDeposit": true,
+    "category": "Salary"
+  },
+  {
+    "title": "Mother Dairy",
+    "date": "2026-03-17",
+    "amount": 266.42,
+    "isDeposit": true,
+    "category": "Shopping"
+  },
+  {
+    "title": "Karun Mirza",
+    "date": "2026-03-17",
+    "amount": 1078.77,
+    "isDeposit": true,
+    "category": "Salary"
+  },
+  {
+    "title": "Darsh Singh",
+    "date": "2026-03-17",
+    "amount": 696.4,
+    "isDeposit": true,
+    "category": "Food & Dining"
+  },
+  {
+    "title": "Star Health Insurance",
+    "date": "2026-03-17",
+    "amount": 2470.87,
+    "isDeposit": false,
+    "category": "Bills & Utilities"
+  },
+  {
+    "title": "Sri Shop",
+    "date": "2026-03-16",
+    "amount": 2570.81,
+    "isDeposit": false,
+    "category": "Bills & Utilities"
+  },
+  {
+    "title": "Aarav Pandey",
+    "date": "2026-03-16",
+    "amount": 2150.9,
+    "isDeposit": true,
+    "category": "Transport"
+  },
+  {
+    "title": "Vihaan Ali",
+    "date": "2026-03-16",
+    "amount": 1349.26,
+    "isDeposit": true,
+    "category": "Bills & Utilities"
+  },
+  {
+    "title": "D-Mart",
+    "date": "2026-03-16",
+    "amount": 660.81,
+    "isDeposit": false,
+    "category": "Education"
+  },
+  {
+    "title": "Arun Paul",
+    "date": "2026-03-16",
+    "amount": 1502.68,
+    "isDeposit": false,
+    "category": "Salary"
+  },
+  {
+    "title": "Gupta Works",
+    "date": "2026-03-15",
+    "amount": 207.08,
+    "isDeposit": true,
+    "category": "Travel"
+  },
+  {
+    "title": "Sinha & Sons",
+    "date": "2026-03-15",
+    "amount": 428.94,
+    "isDeposit": false,
+    "category": "Shopping"
+  },
+  {
+    "title": "Shreya Dey",
+    "date": "2026-03-15",
+    "amount": 1207.92,
+    "isDeposit": true,
+    "category": "Bills & Utilities"
+  },
+  {
+    "title": "Farhan Birla",
+    "date": "2026-03-15",
+    "amount": 1426.39,
+    "isDeposit": true,
+    "category": "Transport"
+  },
+  {
+    "title": "Snapdeal",
+    "date": "2026-03-14",
+    "amount": 2558.79,
+    "isDeposit": true,
+    "category": "Food & Dining"
+  },
+  {
+    "title": "Harpreet Qureshi",
+    "date": "2026-03-14",
+    "amount": 2068.47,
+    "isDeposit": false,
+    "category": "Entertainment"
+  },
+  {
+    "title": "Sai Distributors",
+    "date": "2026-03-14",
+    "amount": 2961.48,
+    "isDeposit": true,
+    "category": "Shopping"
+  },
+  {
+    "title": "Ansari Logistics",
+    "date": "2026-03-14",
+    "amount": 412.06,
+    "isDeposit": true,
+    "category": "Shopping"
+  },
+  {
+    "title": "Indane Gas",
+    "date": "2026-03-14",
+    "amount": 2938.68,
+    "isDeposit": true,
+    "category": "Travel"
+  },
+  {
+    "title": "Arun Rajput",
+    "date": "2026-03-14",
+    "amount": 1118.34,
+    "isDeposit": true,
+    "category": "Shopping"
+  },
+  {
+    "title": "Kaur Distributors",
+    "date": "2026-03-14",
+    "amount": 569.91,
+    "isDeposit": false,
+    "category": "Shopping"
+  },
+  {
+    "title": "Golden Shop",
+    "date": "2026-03-13",
+    "amount": 1393.28,
+    "isDeposit": false,
+    "category": "Shopping"
+  },
+  {
+    "title": "Ananya Doshi",
+    "date": "2026-03-13",
+    "amount": 1963.26,
+    "isDeposit": true,
+    "category": "Health & Medical"
+  },
+  {
+    "title": "Google Pay",
+    "date": "2026-03-13",
+    "amount": 653.16,
+    "isDeposit": true,
+    "category": "Salary"
+  },
+  {
+    "title": "Star Health Insurance",
+    "date": "2026-03-13",
+    "amount": 253.42,
+    "isDeposit": true,
+    "category": "Shopping"
+  },
+  {
+    "title": "Aryan Godrej",
+    "date": "2026-03-12",
+    "amount": 1882.25,
+    "isDeposit": true,
+    "category": "Health & Medical"
+  },
+  {
+    "title": "Anjali Bhatia",
+    "date": "2026-03-12",
+    "amount": 1980.51,
+    "isDeposit": false,
+    "category": "Food & Dining"
+  },
+  {
+    "title": "Bhatia Jewellers",
+    "date": "2026-03-12",
+    "amount": 715.55,
+    "isDeposit": false,
+    "category": "Bills & Utilities"
+  },
+  {
+    "title": "Rajesh Sethi",
+    "date": "2026-03-12",
+    "amount": 2830.3,
+    "isDeposit": true,
+    "category": "Education"
+  },
+  {
+    "title": "Amit Desai",
+    "date": "2026-03-11",
+    "amount": 1359.77,
+    "isDeposit": true,
+    "category": "Transport"
+  },
+  {
+    "title": "Ritvik Mandal",
+    "date": "2026-03-11",
+    "amount": 1872.58,
+    "isDeposit": false,
+    "category": "Transport"
+  },
+  {
+    "title": "HCL Pharmacy",
+    "date": "2026-03-11",
+    "amount": 1205.39,
+    "isDeposit": true,
+    "category": "Shopping"
+  },
+  {
+    "title": "Amul Dairy",
+    "date": "2026-03-10",
+    "amount": 731.16,
+    "isDeposit": true,
+    "category": "Subscriptions"
+  },
+  {
+    "title": "Star Logistics",
+    "date": "2026-03-10",
+    "amount": 142.62,
+    "isDeposit": false,
+    "category": "Education"
+  },
+  {
+    "title": "Haldiram's",
+    "date": "2026-03-10",
+    "amount": 2877.11,
+    "isDeposit": true,
+    "category": "Gifts & Donations"
+  },
+  {
+    "title": "Dey Pvt Ltd",
+    "date": "2026-03-10",
+    "amount": 2250.09,
+    "isDeposit": true,
+    "category": "Entertainment"
+  },
+  {
+    "title": "LIC India",
+    "date": "2026-03-10",
+    "amount": 2825.65,
+    "isDeposit": false,
+    "category": "Shopping"
+  },
+  {
+    "title": "Arjun Kumar",
+    "date": "2026-03-09",
+    "amount": 2175.8,
+    "isDeposit": true,
+    "category": "Food & Dining"
+  },
+  {
+    "title": "Nikhil Malhotra",
+    "date": "2026-03-09",
+    "amount": 1142.99,
+    "isDeposit": true,
+    "category": "Food & Dining"
+  },
+  {
+    "title": "Geeta Sharma",
+    "date": "2026-03-09",
+    "amount": 2831.01,
+    "isDeposit": true,
+    "category": "Food & Dining"
+  },
+  {
+    "title": "Tata Finance",
+    "date": "2026-03-09",
+    "amount": 1194.41,
+    "isDeposit": false,
+    "category": "Shopping"
+  },
+  {
+    "title": "Yatra",
+    "date": "2026-03-09",
+    "amount": 788.05,
+    "isDeposit": true,
+    "category": "Shopping"
+  },
+  {
+    "title": "Advaith Menon",
+    "date": "2026-03-09",
+    "amount": 1115.06,
+    "isDeposit": false,
+    "category": "Gifts & Donations"
+  },
+  {
+    "title": "Uber India",
+    "date": "2026-03-08",
+    "amount": 241.79,
+    "isDeposit": true,
+    "category": "Transport"
+  },
+  {
+    "title": "Birla Services",
+    "date": "2026-03-08",
+    "amount": 991.44,
+    "isDeposit": false,
+    "category": "Entertainment"
+  },
+  {
+    "title": "Naidu & Sons",
+    "date": "2026-03-08",
+    "amount": 847.77,
+    "isDeposit": false,
+    "category": "Shopping"
+  },
+  {
+    "title": "Birla Logistics",
+    "date": "2026-03-08",
+    "amount": 712.97,
+    "isDeposit": true,
+    "category": "Entertainment"
+  },
+  {
+    "title": "Cleartrip",
+    "date": "2026-03-08",
+    "amount": 2768.42,
+    "isDeposit": true,
+    "category": "Transport"
+  },
+  {
+    "title": "Tata Finance",
+    "date": "2026-03-07",
+    "amount": 254.36,
+    "isDeposit": false,
+    "category": "Food & Dining"
+  },
+  {
+    "title": "Gupta Suppliers",
+    "date": "2026-03-07",
+    "amount": 2780.28,
+    "isDeposit": true,
+    "category": "Rent"
+  },
+  {
+    "title": "Farhan Roy",
+    "date": "2026-03-07",
+    "amount": 1205.27,
+    "isDeposit": false,
+    "category": "Entertainment"
+  },
+  {
+    "title": "LIC India",
+    "date": "2026-03-07",
+    "amount": 450.46,
+    "isDeposit": false,
+    "category": "Bills & Utilities"
+  },
+  {
+    "title": "Google Pay",
+    "date": "2026-03-07",
+    "amount": 1484.04,
+    "isDeposit": true,
+    "category": "Health & Medical"
+  },
+  {
+    "title": "Das Motors",
+    "date": "2026-03-07",
+    "amount": 2609.02,
+    "isDeposit": true,
+    "category": "Health & Medical"
+  },
+  {
+    "title": "BookMyShow",
+    "date": "2026-03-07",
+    "amount": 663.94,
+    "isDeposit": true,
+    "category": "Salary"
+  },
+  {
+    "title": "Ola",
+    "date": "2026-03-06",
+    "amount": 443.13,
+    "isDeposit": true,
+    "category": "Travel"
+  },
+  {
+    "title": "Amazon India",
+    "date": "2026-03-06",
+    "amount": 1943.9,
+    "isDeposit": true,
+    "category": "Rent"
+  },
+  {
+    "title": "BookMyShow",
+    "date": "2026-03-06",
+    "amount": 2523.37,
+    "isDeposit": false,
+    "category": "Shopping"
+  },
+  {
+    "title": "New Mart",
+    "date": "2026-03-06",
+    "amount": 1036.81,
+    "isDeposit": true,
+    "category": "Rent"
+  },
+  {
+    "title": "Bhatt Mart",
+    "date": "2026-03-06",
+    "amount": 2511.16,
+    "isDeposit": true,
+    "category": "Food & Dining"
+  },
+  {
+    "title": "Shakti Ghosh",
+    "date": "2026-03-06",
+    "amount": 1190.95,
+    "isDeposit": true,
+    "category": "Transport"
+  },
+  {
+    "title": "Patel Jewellers",
+    "date": "2026-03-05",
+    "amount": 1763.95,
+    "isDeposit": true,
+    "category": "Freelance Income"
+  },
+  {
+    "title": "Pandey Industries",
+    "date": "2026-03-05",
+    "amount": 999.16,
+    "isDeposit": true,
+    "category": "Shopping"
+  },
+  {
+    "title": "Divya Rajput",
+    "date": "2026-03-05",
+    "amount": 527.15,
+    "isDeposit": false,
+    "category": "Bills & Utilities"
+  },
+  {
+    "title": "Sen Automobiles",
+    "date": "2026-03-05",
+    "amount": 1513.33,
+    "isDeposit": true,
+    "category": "Bills & Utilities"
+  },
+  {
+    "title": "Sneha Reddy",
+    "date": "2026-03-04",
+    "amount": 955.65,
+    "isDeposit": false,
+    "category": "Food & Dining"
+  },
+  {
+    "title": "Kranti Sen",
+    "date": "2026-03-04",
+    "amount": 2822.53,
+    "isDeposit": true,
+    "category": "Rent"
+  },
+  {
+    "title": "Dinesh Sheikh",
+    "date": "2026-03-04",
+    "amount": 2435.04,
+    "isDeposit": true,
+    "category": "Food & Dining"
+  },
+  {
+    "title": "Indian Oil",
+    "date": "2026-03-04",
+    "amount": 2617.98,
+    "isDeposit": true,
+    "category": "Travel"
+  },
+  {
+    "title": "Ishaan Agarwal",
+    "date": "2026-03-04",
+    "amount": 528.64,
+    "isDeposit": false,
+    "category": "Gifts & Donations"
+  },
+  {
+    "title": "Star Health Insurance",
+    "date": "2026-03-04",
+    "amount": 98.94,
+    "isDeposit": true,
+    "category": "Salary"
+  },
+  {
+    "title": "Reyansh Nair",
+    "date": "2026-03-04",
+    "amount": 2019.14,
+    "isDeposit": true,
+    "category": "Food & Dining"
+  },
+  {
+    "title": "Arora Works",
+    "date": "2026-03-04",
+    "amount": 2871.18,
+    "isDeposit": true,
+    "category": "Bills & Utilities"
+  },
+  {
+    "title": "Sai Chatterjee",
+    "date": "2026-03-04",
+    "amount": 1176.42,
+    "isDeposit": false,
+    "category": "Food & Dining"
+  },
+  {
+    "title": "Patel Store",
+    "date": "2026-03-04",
+    "amount": 241.38,
+    "isDeposit": true,
+    "category": "Investments"
+  },
+  {
+    "title": "Bajaj Solutions",
+    "date": "2026-03-03",
+    "amount": 15.07,
+    "isDeposit": true,
+    "category": "Insurance"
+  },
+  {
+    "title": "Ali Pvt Ltd",
+    "date": "2026-03-03",
+    "amount": 2358.16,
+    "isDeposit": false,
+    "category": "Bills & Utilities"
+  },
+  {
+    "title": "Vihaan Tiwari",
+    "date": "2026-03-03",
+    "amount": 2088.32,
+    "isDeposit": true,
+    "category": "Food & Dining"
+  },
+  {
+    "title": "Darsh Bhatt",
+    "date": "2026-03-03",
+    "amount": 1345.74,
+    "isDeposit": true,
+    "category": "Health & Medical"
+  },
+  {
+    "title": "Paytm",
+    "date": "2026-03-03",
+    "amount": 2045.51,
+    "isDeposit": true,
+    "category": "Salary"
+  },
+  {
+    "title": "Pooja Malhotra",
+    "date": "2026-03-03",
+    "amount": 2922.31,
+    "isDeposit": true,
+    "category": "Education"
+  },
+  {
+    "title": "Das & Sons",
+    "date": "2026-03-03",
+    "amount": 559.83,
+    "isDeposit": false,
+    "category": "Food & Dining"
+  },
+  {
+    "title": "Isha Anand",
+    "date": "2026-03-02",
+    "amount": 839.45,
+    "isDeposit": true,
+    "category": "Travel"
+  },
+  {
+    "title": "Ishaan Chopra",
+    "date": "2026-03-02",
+    "amount": 2002.24,
+    "isDeposit": false,
+    "category": "Rent"
+  },
+  {
+    "title": "Ali Suppliers",
+    "date": "2026-03-02",
+    "amount": 1788.61,
+    "isDeposit": true,
+    "category": "Food & Dining"
+  },
+  {
+    "title": "Kotak Mahindra",
+    "date": "2026-03-02",
+    "amount": 2258.59,
+    "isDeposit": true,
+    "category": "Shopping"
+  },
+  {
+    "title": "Tiwari Consultancy",
+    "date": "2026-03-02",
+    "amount": 1600.95,
+    "isDeposit": true,
+    "category": "Salary"
+  },
+  {
+    "title": "Dubey Exports",
+    "date": "2026-03-01",
+    "amount": 1652.77,
+    "isDeposit": true,
+    "category": "Education"
+  },
+  {
+    "title": "Mother Dairy",
+    "date": "2026-03-01",
+    "amount": 1700.81,
+    "isDeposit": false,
+    "category": "Rent"
+  },
+  {
+    "title": "Ishaan Das",
+    "date": "2026-02-28",
+    "amount": 2087.26,
+    "isDeposit": true,
+    "category": "Education"
+  },
+  {
+    "title": "Star Health Insurance",
+    "date": "2026-02-28",
+    "amount": 1811.66,
+    "isDeposit": false,
+    "category": "Health & Medical"
+  },
+  {
+    "title": "Imran Yadav",
+    "date": "2026-02-28",
+    "amount": 2465.72,
+    "isDeposit": false,
+    "category": "Education"
+  },
+  {
+    "title": "Agarwal & Sons",
+    "date": "2026-02-27",
+    "amount": 744.36,
+    "isDeposit": true,
+    "category": "Food & Dining"
+  },
+  {
+    "title": "Zomato",
+    "date": "2026-02-27",
+    "amount": 1217.83,
+    "isDeposit": true,
+    "category": "Food & Dining"
+  },
+  {
+    "title": "Wadia Pvt Ltd",
+    "date": "2026-02-27",
+    "amount": 2625.35,
+    "isDeposit": false,
+    "category": "Shopping"
+  },
+  {
+    "title": "Zomato Medical",
+    "date": "2026-02-27",
+    "amount": 658.34,
+    "isDeposit": true,
+    "category": "Food & Dining"
+  },
+  {
+    "title": "Reyansh Naidu",
+    "date": "2026-02-27",
+    "amount": 1807.73,
+    "isDeposit": false,
+    "category": "Health & Medical"
+  },
+  {
+    "title": "Advaith Chaudhary",
+    "date": "2026-02-27",
+    "amount": 1838.93,
+    "isDeposit": false,
+    "category": "Shopping"
+  },
+  {
+    "title": "Birla Consultancy",
+    "date": "2026-02-27",
+    "amount": 1198.23,
+    "isDeposit": true,
+    "category": "Bills & Utilities"
+  },
+  {
+    "title": "Sita Sheikh",
+    "date": "2026-02-27",
+    "amount": 1728.78,
+    "isDeposit": false,
+    "category": "Bills & Utilities"
+  },
+  {
+    "title": "Patel Services",
+    "date": "2026-02-27",
+    "amount": 597.66,
+    "isDeposit": true,
+    "category": "Food & Dining"
+  },
+  {
+    "title": "Trivedi Traders",
+    "date": "2026-02-26",
+    "amount": 1688.04,
+    "isDeposit": true,
+    "category": "Food & Dining"
+  },
+  {
+    "title": "Mother Dairy",
+    "date": "2026-02-26",
+    "amount": 2616.97,
+    "isDeposit": true,
+    "category": "Transport"
+  },
+  {
+    "title": "Google Pay",
+    "date": "2026-02-26",
+    "amount": 667.98,
+    "isDeposit": true,
+    "category": "Food & Dining"
+  },
+  {
+    "title": "Bharat Gas",
+    "date": "2026-02-26",
+    "amount": 863.06,
+    "isDeposit": true,
+    "category": "Shopping"
+  },
+  {
+    "title": "Ankur Reddy",
+    "date": "2026-02-26",
+    "amount": 1105.32,
+    "isDeposit": true,
+    "category": "Rent"
+  },
+  {
+    "title": "Modern Pharmacy",
+    "date": "2026-02-26",
+    "amount": 868.5,
+    "isDeposit": false,
+    "category": "Transport"
+  },
+  {
+    "title": "Tanvi Chatterjee",
+    "date": "2026-02-26",
+    "amount": 1860.66,
+    "isDeposit": false,
+    "category": "Transport"
+  },
+  {
+    "title": "Paytm",
+    "date": "2026-02-26",
+    "amount": 284.38,
+    "isDeposit": false,
+    "category": "Food & Dining"
+  },
+  {
+    "title": "Radha Godrej",
+    "date": "2026-02-25",
+    "amount": 2049.42,
+    "isDeposit": false,
+    "category": "Transport"
+  },
+  {
+    "title": "Aayansh Khanna",
+    "date": "2026-02-24",
+    "amount": 1813,
+    "isDeposit": true,
+    "category": "Rent"
+  },
+  {
+    "title": "Nisha Ansari",
+    "date": "2026-02-24",
+    "amount": 2695.91,
+    "isDeposit": false,
+    "category": "Shopping"
+  },
+  {
+    "title": "BookMyShow",
+    "date": "2026-02-24",
+    "amount": 2671.38,
+    "isDeposit": true,
+    "category": "Bills & Utilities"
+  },
+  {
+    "title": "Mehta Consultancy",
+    "date": "2026-02-24",
+    "amount": 348.99,
+    "isDeposit": true,
+    "category": "Bills & Utilities"
+  },
+  {
+    "title": "Arjun Singh",
+    "date": "2026-02-24",
+    "amount": 230.23,
+    "isDeposit": false,
+    "category": "Bills & Utilities"
+  },
+  {
+    "title": "Sharma Enterprises",
+    "date": "2026-02-24",
+    "amount": 155.58,
+    "isDeposit": false,
+    "category": "Investments"
+  },
+  {
+    "title": "Aditya Godrej",
+    "date": "2026-02-23",
+    "amount": 2692.22,
+    "isDeposit": true,
+    "category": "Education"
+  },
+  {
+    "title": "Arjun Anand",
+    "date": "2026-02-23",
+    "amount": 366.22,
+    "isDeposit": false,
+    "category": "Entertainment"
+  },
+  {
+    "title": "Manpreet Godrej",
+    "date": "2026-02-23",
+    "amount": 2599,
+    "isDeposit": true,
+    "category": "Shopping"
+  },
+  {
+    "title": "Mondal Electronics",
+    "date": "2026-02-23",
+    "amount": 2651.99,
+    "isDeposit": false,
+    "category": "Travel"
+  },
+  {
+    "title": "Shree Foods",
+    "date": "2026-02-23",
+    "amount": 2719.47,
+    "isDeposit": false,
+    "category": "Salary"
+  },
+  {
+    "title": "Gurpreet Qureshi",
+    "date": "2026-02-22",
+    "amount": 2733.13,
+    "isDeposit": true,
+    "category": "Shopping"
+  },
+  {
+    "title": "Swadeshi Store",
+    "date": "2026-02-22",
+    "amount": 246.4,
+    "isDeposit": false,
+    "category": "Salary"
+  },
+  {
+    "title": "Banerjee Exports",
+    "date": "2026-02-22",
+    "amount": 1085.45,
+    "isDeposit": true,
+    "category": "Rent"
+  },
+  {
+    "title": "Imran Shah",
+    "date": "2026-02-22",
+    "amount": 2467.33,
+    "isDeposit": true,
+    "category": "Transport"
+  },
+  {
+    "title": "Vodafone India",
+    "date": "2026-02-22",
+    "amount": 2816.41,
+    "isDeposit": false,
+    "category": "Entertainment"
+  },
+  {
+    "title": "Reyansh Jain",
+    "date": "2026-02-21",
+    "amount": 384.31,
+    "isDeposit": true,
+    "category": "Insurance"
+  },
+  {
+    "title": "Premium Electronics",
+    "date": "2026-02-21",
+    "amount": 1238.15,
+    "isDeposit": true,
+    "category": "Shopping"
+  },
+  {
+    "title": "ICICI Bank",
+    "date": "2026-02-21",
+    "amount": 2346.35,
+    "isDeposit": true,
+    "category": "Shopping"
+  },
+  {
+    "title": "Wadia Agency",
+    "date": "2026-02-21",
+    "amount": 1836.57,
+    "isDeposit": false,
+    "category": "Investments"
+  },
+  {
+    "title": "Swadeshi Consultancy",
+    "date": "2026-02-21",
+    "amount": 2050.23,
+    "isDeposit": true,
+    "category": "Freelance Income"
+  },
+  {
+    "title": "Star Bazaar",
+    "date": "2026-02-20",
+    "amount": 2321.5,
+    "isDeposit": false,
+    "category": "Entertainment"
+  },
+  {
+    "title": "Indane Gas",
+    "date": "2026-02-20",
+    "amount": 823.6,
+    "isDeposit": false,
+    "category": "Transport"
+  },
+  {
+    "title": "Pranav Mehta",
+    "date": "2026-02-20",
+    "amount": 1491.66,
+    "isDeposit": false,
+    "category": "Health & Medical"
+  },
+  {
+    "title": "Tiwari Foods",
+    "date": "2026-02-20",
+    "amount": 1099.28,
+    "isDeposit": true,
+    "category": "Salary"
+  },
+  {
+    "title": "Agarwal Medical",
+    "date": "2026-02-20",
+    "amount": 2910.5,
+    "isDeposit": false,
+    "category": "Shopping"
+  },
+  {
+    "title": "Radha Mishra",
+    "date": "2026-02-20",
+    "amount": 295.07,
+    "isDeposit": true,
+    "category": "Transport"
+  },
+  {
+    "title": "Zomato",
+    "date": "2026-02-19",
+    "amount": 1717.07,
+    "isDeposit": true,
+    "category": "Shopping"
+  },
+  {
+    "title": "Manpreet Parikh",
+    "date": "2026-02-19",
+    "amount": 336.4,
+    "isDeposit": true,
+    "category": "Shopping"
+  },
+  {
+    "title": "Kranti Kapoor",
+    "date": "2026-02-19",
+    "amount": 2314.04,
+    "isDeposit": false,
+    "category": "Food & Dining"
+  },
+  {
+    "title": "Paytm",
+    "date": "2026-02-19",
+    "amount": 1549.37,
+    "isDeposit": true,
+    "category": "Transport"
+  },
+  {
+    "title": "Jio Recharge",
+    "date": "2026-02-18",
+    "amount": 325.14,
+    "isDeposit": true,
+    "category": "Food & Dining"
+  },
+  {
+    "title": "Sunita Jain",
+    "date": "2026-02-18",
+    "amount": 1278.1,
+    "isDeposit": true,
+    "category": "Shopping"
+  },
+  {
+    "title": "Nair Industries",
+    "date": "2026-02-18",
+    "amount": 2209.73,
+    "isDeposit": true,
+    "category": "Rent"
+  },
+  {
+    "title": "Modern Industries",
+    "date": "2026-02-18",
+    "amount": 1240.53,
+    "isDeposit": true,
+    "category": "Health & Medical"
+  },
+  {
+    "title": "Khanna Travels",
+    "date": "2026-02-18",
+    "amount": 390.93,
+    "isDeposit": false,
+    "category": "Rent"
+  },
+  {
+    "title": "Bharat Motors",
+    "date": "2026-02-18",
+    "amount": 1492.21,
+    "isDeposit": false,
+    "category": "Food & Dining"
+  },
+  {
+    "title": "Mehta Consultancy",
+    "date": "2026-02-18",
+    "amount": 2890.64,
+    "isDeposit": false,
+    "category": "Shopping"
+  },
+  {
+    "title": "Kavya Tiwari",
+    "date": "2026-02-18",
+    "amount": 66.29,
+    "isDeposit": true,
+    "category": "Food & Dining"
+  },
+  {
+    "title": "Lakshmi Ali",
+    "date": "2026-02-18",
+    "amount": 1991.54,
+    "isDeposit": false,
+    "category": "Food & Dining"
+  },
+  {
+    "title": "Gurpreet Joshi",
+    "date": "2026-02-18",
+    "amount": 2896.6,
+    "isDeposit": false,
+    "category": "Freelance Income"
+  },
+  {
+    "title": "Jaspreet Rao",
+    "date": "2026-02-18",
+    "amount": 2758.51,
+    "isDeposit": false,
+    "category": "Shopping"
+  },
+  {
+    "title": "More Supermarket",
+    "date": "2026-02-17",
+    "amount": 2726.94,
+    "isDeposit": true,
+    "category": "Bills & Utilities"
+  },
+  {
+    "title": "Imran Nair",
+    "date": "2026-02-17",
+    "amount": 1743.15,
+    "isDeposit": true,
+    "category": "Education"
+  },
+  {
+    "title": "Chaudhary Exports",
+    "date": "2026-02-17",
+    "amount": 395.93,
+    "isDeposit": true,
+    "category": "Transport"
+  },
+  {
+    "title": "Sri Solutions",
+    "date": "2026-02-16",
+    "amount": 551.49,
+    "isDeposit": true,
+    "category": "Travel"
+  },
+  {
+    "title": "Jaspreet Yadav",
+    "date": "2026-02-16",
+    "amount": 560.71,
+    "isDeposit": true,
+    "category": "Rent"
+  },
+  {
+    "title": "Geeta Singh",
+    "date": "2026-02-16",
+    "amount": 2837.09,
+    "isDeposit": true,
+    "category": "Food & Dining"
+  },
+  {
+    "title": "Amul Dairy",
+    "date": "2026-02-16",
+    "amount": 807.12,
+    "isDeposit": true,
+    "category": "Transport"
+  },
+  {
+    "title": "Kranti Sheikh",
+    "date": "2026-02-16",
+    "amount": 13.49,
+    "isDeposit": false,
+    "category": "Travel"
+  },
+  {
+    "title": "Shree Motors",
+    "date": "2026-02-16",
+    "amount": 1436.25,
+    "isDeposit": false,
+    "category": "Food & Dining"
+  },
+  {
+    "title": "Shanti Malhotra",
+    "date": "2026-02-15",
+    "amount": 2692.64,
+    "isDeposit": true,
+    "category": "Bills & Utilities"
+  },
+  {
+    "title": "Sai Tiwari",
+    "date": "2026-02-15",
+    "amount": 268.89,
+    "isDeposit": true,
+    "category": "Food & Dining"
+  },
+  {
+    "title": "Nisha Banerjee",
+    "date": "2026-02-15",
+    "amount": 2070.04,
+    "isDeposit": false,
+    "category": "Food & Dining"
+  },
+  {
+    "title": "Geeta Ali",
+    "date": "2026-02-15",
+    "amount": 2793.23,
+    "isDeposit": true,
+    "category": "Food & Dining"
+  },
+  {
+    "title": "Meesho",
+    "date": "2026-02-15",
+    "amount": 825.09,
+    "isDeposit": true,
+    "category": "Health & Medical"
+  },
+  {
+    "title": "HDFC Bank",
+    "date": "2026-02-15",
+    "amount": 1728.62,
+    "isDeposit": true,
+    "category": "Food & Dining"
+  },
+  {
+    "title": "Kavya Mukherjee",
+    "date": "2026-02-14",
+    "amount": 2927.34,
+    "isDeposit": true,
+    "category": "Health & Medical"
+  },
+  {
+    "title": "Rao Consultancy",
+    "date": "2026-02-14",
+    "amount": 2834.48,
+    "isDeposit": false,
+    "category": "Freelance Income"
+  },
+  {
+    "title": "National Foods",
+    "date": "2026-02-14",
+    "amount": 119.09,
+    "isDeposit": true,
+    "category": "Rent"
+  },
+  {
+    "title": "Wipro Enterprises",
+    "date": "2026-02-14",
+    "amount": 2658.28,
+    "isDeposit": true,
+    "category": "Bills & Utilities"
+  },
+  {
+    "title": "Aditya Kapoor",
+    "date": "2026-02-14",
+    "amount": 2080.9,
+    "isDeposit": false,
+    "category": "Bills & Utilities"
+  },
+  {
+    "title": "Jio Recharge",
+    "date": "2026-02-13",
+    "amount": 1585.74,
+    "isDeposit": true,
+    "category": "Transport"
+  },
+  {
+    "title": "Dinesh Mehta",
+    "date": "2026-02-13",
+    "amount": 243.11,
+    "isDeposit": true,
+    "category": "Insurance"
+  },
+  {
+    "title": "Reliance & Sons",
+    "date": "2026-02-13",
+    "amount": 1852.8,
+    "isDeposit": true,
+    "category": "Bills & Utilities"
+  },
+  {
+    "title": "Google Pay",
+    "date": "2026-02-13",
+    "amount": 1814.93,
+    "isDeposit": true,
+    "category": "Health & Medical"
+  },
+  {
+    "title": "Bajaj Bazaar",
+    "date": "2026-02-13",
+    "amount": 864.23,
+    "isDeposit": true,
+    "category": "Bills & Utilities"
+  },
+  {
+    "title": "Shreya Roy",
+    "date": "2026-02-13",
+    "amount": 1970.83,
+    "isDeposit": false,
+    "category": "Health & Medical"
+  },
+  {
+    "title": "Haldiram's",
+    "date": "2026-02-13",
+    "amount": 276.37,
+    "isDeposit": true,
+    "category": "Food & Dining"
+  },
+  {
+    "title": "National Logistics",
+    "date": "2026-02-12",
+    "amount": 483.62,
+    "isDeposit": true,
+    "category": "Food & Dining"
+  },
+  {
+    "title": "Kavya Verma",
+    "date": "2026-02-12",
+    "amount": 1221.82,
+    "isDeposit": true,
+    "category": "Education"
+  },
+  {
+    "title": "More Supermarket",
+    "date": "2026-02-11",
+    "amount": 2701.18,
+    "isDeposit": false,
+    "category": "Bills & Utilities"
+  },
+  {
+    "title": "Wipro Store",
+    "date": "2026-02-11",
+    "amount": 541.31,
+    "isDeposit": true,
+    "category": "Bills & Utilities"
+  },
+  {
+    "title": "Haldiram's",
+    "date": "2026-02-11",
+    "amount": 2731.2,
+    "isDeposit": false,
+    "category": "Transport"
+  },
+  {
+    "title": "Infosys Industries",
+    "date": "2026-02-11",
+    "amount": 2097.06,
+    "isDeposit": false,
+    "category": "Food & Dining"
+  },
+  {
+    "title": "MakeMyTrip",
+    "date": "2026-02-11",
+    "amount": 462.13,
+    "isDeposit": false,
+    "category": "Food & Dining"
+  },
+  {
+    "title": "New Logistics",
+    "date": "2026-02-11",
+    "amount": 1075.69,
+    "isDeposit": true,
+    "category": "Salary"
+  },
+  {
+    "title": "Anjali Oberoi",
+    "date": "2026-02-11",
+    "amount": 547.77,
+    "isDeposit": true,
+    "category": "Food & Dining"
+  },
+  {
+    "title": "Das Mart",
+    "date": "2026-02-11",
+    "amount": 2615.12,
+    "isDeposit": false,
+    "category": "Transport"
+  },
+  {
+    "title": "Jain Pvt Ltd",
+    "date": "2026-02-10",
+    "amount": 2039.04,
+    "isDeposit": true,
+    "category": "Entertainment"
+  },
+  {
+    "title": "Shaurya Krishnan",
+    "date": "2026-02-10",
+    "amount": 1512.79,
+    "isDeposit": false,
+    "category": "Shopping"
+  },
+  {
+    "title": "Bharat Suppliers",
+    "date": "2026-02-10",
+    "amount": 1130.3,
+    "isDeposit": true,
+    "category": "Salary"
+  },
+  {
+    "title": "Infosys Logistics",
+    "date": "2026-02-10",
+    "amount": 2578.61,
+    "isDeposit": true,
+    "category": "Food & Dining"
+  },
+  {
+    "title": "Navneet Dey",
+    "date": "2026-02-10",
+    "amount": 1033.16,
+    "isDeposit": true,
+    "category": "Entertainment"
+  },
+  {
+    "title": "Zomato",
+    "date": "2026-02-09",
+    "amount": 637.42,
+    "isDeposit": true,
+    "category": "Travel"
+  },
+  {
+    "title": "Ishaan Sinha",
+    "date": "2026-02-09",
+    "amount": 2366.02,
+    "isDeposit": true,
+    "category": "Entertainment"
+  },
+  {
+    "title": "Bhatia Motors",
+    "date": "2026-02-09",
+    "amount": 532.62,
+    "isDeposit": false,
+    "category": "Insurance"
+  },
+  {
+    "title": "Reyansh Ghosh",
+    "date": "2026-02-09",
+    "amount": 860.99,
+    "isDeposit": true,
+    "category": "Rent"
+  },
+  {
+    "title": "Zomato",
+    "date": "2026-02-09",
+    "amount": 2237.71,
+    "isDeposit": true,
+    "category": "Food & Dining"
+  },
+  {
+    "title": "Shree Suppliers",
+    "date": "2026-02-08",
+    "amount": 1606.32,
+    "isDeposit": true,
+    "category": "Salary"
+  },
+  {
+    "title": "Tarun Reddy",
+    "date": "2026-02-08",
+    "amount": 805.32,
+    "isDeposit": true,
+    "category": "Bills & Utilities"
+  },
+  {
+    "title": "Bharat Traders",
+    "date": "2026-02-08",
+    "amount": 1665.3,
+    "isDeposit": true,
+    "category": "Transport"
+  },
+  {
+    "title": "Atharv Wadia",
+    "date": "2026-02-08",
+    "amount": 690.11,
+    "isDeposit": true,
+    "category": "Shopping"
+  },
+  {
+    "title": "Vivaan Sheikh",
+    "date": "2026-02-08",
+    "amount": 2452.33,
+    "isDeposit": false,
+    "category": "Bills & Utilities"
+  },
+  {
+    "title": "Mehta Solutions",
+    "date": "2026-02-07",
+    "amount": 2181.03,
+    "isDeposit": true,
+    "category": "Bills & Utilities"
+  },
+  {
+    "title": "Vihaan Patel",
+    "date": "2026-02-07",
+    "amount": 1559.5,
+    "isDeposit": true,
+    "category": "Food & Dining"
+  },
+  {
+    "title": "Yatra",
+    "date": "2026-02-07",
+    "amount": 758.45,
+    "isDeposit": false,
+    "category": "Shopping"
+  },
+  {
+    "title": "Karan Ali",
+    "date": "2026-02-07",
+    "amount": 719.88,
+    "isDeposit": true,
+    "category": "Shopping"
+  },
+  {
+    "title": "Sunita Sen",
+    "date": "2026-02-07",
+    "amount": 916.54,
+    "isDeposit": true,
+    "category": "Transport"
+  },
+  {
+    "title": "Pooja Bhatia",
+    "date": "2026-02-07",
+    "amount": 2271.55,
+    "isDeposit": true,
+    "category": "Insurance"
+  },
+  {
+    "title": "Radha Khan",
+    "date": "2026-02-07",
+    "amount": 685.45,
+    "isDeposit": true,
+    "category": "Food & Dining"
+  },
+  {
+    "title": "Jai Solutions",
+    "date": "2026-02-07",
+    "amount": 703.55,
+    "isDeposit": true,
+    "category": "Bills & Utilities"
+  },
+  {
+    "title": "Shanti Sinha",
+    "date": "2026-02-07",
+    "amount": 2854.43,
+    "isDeposit": false,
+    "category": "Transport"
+  },
+  {
+    "title": "Ansari Foods",
+    "date": "2026-02-07",
+    "amount": 568.72,
+    "isDeposit": false,
+    "category": "Entertainment"
+  },
+  {
+    "title": "Vodafone India",
+    "date": "2026-02-07",
+    "amount": 1385.69,
+    "isDeposit": false,
+    "category": "Food & Dining"
+  },
+  {
+    "title": "Geeta Doshi",
+    "date": "2026-02-06",
+    "amount": 1461.38,
+    "isDeposit": true,
+    "category": "Shopping"
+  },
+  {
+    "title": "Jai Traders",
+    "date": "2026-02-06",
+    "amount": 2065.01,
+    "isDeposit": true,
+    "category": "Education"
+  },
+  {
+    "title": "New Electronics",
+    "date": "2026-02-06",
+    "amount": 1076.99,
+    "isDeposit": true,
+    "category": "Bills & Utilities"
+  },
+  {
+    "title": "Mehta Works",
+    "date": "2026-02-06",
+    "amount": 2136.38,
+    "isDeposit": true,
+    "category": "Food & Dining"
+  },
+  {
+    "title": "Mishra Solutions",
+    "date": "2026-02-06",
+    "amount": 852.72,
+    "isDeposit": true,
+    "category": "Food & Dining"
+  },
+  {
+    "title": "Sunita Naidu",
+    "date": "2026-02-05",
+    "amount": 1491.37,
+    "isDeposit": true,
+    "category": "Shopping"
+  },
+  {
+    "title": "Meesho",
+    "date": "2026-02-05",
+    "amount": 2439.67,
+    "isDeposit": true,
+    "category": "Travel"
+  },
+  {
+    "title": "Kranti Khan",
+    "date": "2026-02-05",
+    "amount": 1787.68,
+    "isDeposit": true,
+    "category": "Transport"
+  },
+  {
+    "title": "Paytm",
+    "date": "2026-02-05",
+    "amount": 1465.22,
+    "isDeposit": true,
+    "category": "Education"
+  },
+  {
+    "title": "Vikram Gandhi",
+    "date": "2026-02-05",
+    "amount": 2881.92,
+    "isDeposit": true,
+    "category": "Food & Dining"
+  },
+  {
+    "title": "Indian Oil",
+    "date": "2026-02-04",
+    "amount": 2163.14,
+    "isDeposit": false,
+    "category": "Education"
+  },
+  {
+    "title": "Manpreet Anand",
+    "date": "2026-02-04",
+    "amount": 176.57,
+    "isDeposit": true,
+    "category": "Salary"
+  },
+  {
+    "title": "Ritvik Naidu",
+    "date": "2026-02-04",
+    "amount": 589,
+    "isDeposit": false,
+    "category": "Rent"
+  },
+  {
+    "title": "Nikhil Naidu",
+    "date": "2026-02-04",
+    "amount": 1088.27,
+    "isDeposit": true,
+    "category": "Shopping"
+  },
+  {
+    "title": "Neha Chatterjee",
+    "date": "2026-02-04",
+    "amount": 1773.41,
+    "isDeposit": true,
+    "category": "Freelance Income"
+  },
+  {
+    "title": "Ishaan Shah",
+    "date": "2026-02-04",
+    "amount": 2031.62,
+    "isDeposit": true,
+    "category": "Food & Dining"
+  },
+  {
+    "title": "Vivaan Bajaj",
+    "date": "2026-02-04",
+    "amount": 2413.06,
+    "isDeposit": true,
+    "category": "Health & Medical"
+  },
+  {
+    "title": "Flipkart",
+    "date": "2026-02-04",
+    "amount": 2698.86,
+    "isDeposit": true,
+    "category": "Transport"
+  },
+  {
+    "title": "Jio Recharge",
+    "date": "2026-02-04",
+    "amount": 2605.06,
+    "isDeposit": true,
+    "category": "Food & Dining"
+  },
+  {
+    "title": "Arjun Mandal",
+    "date": "2026-02-03",
+    "amount": 1327.46,
+    "isDeposit": true,
+    "category": "Shopping"
+  },
+  {
+    "title": "Snapdeal",
+    "date": "2026-02-03",
+    "amount": 1951.99,
+    "isDeposit": false,
+    "category": "Bills & Utilities"
+  },
+  {
+    "title": "Infosys Logistics",
+    "date": "2026-02-03",
+    "amount": 658.09,
+    "isDeposit": false,
+    "category": "Rent"
+  },
+  {
+    "title": "Gupta Jewellers",
+    "date": "2026-02-03",
+    "amount": 668.86,
+    "isDeposit": true,
+    "category": "Shopping"
+  },
+  {
+    "title": "Sunita Shah",
+    "date": "2026-02-03",
+    "amount": 695.42,
+    "isDeposit": false,
+    "category": "Food & Dining"
+  },
+  {
+    "title": "Bajaj Bazaar",
+    "date": "2026-02-03",
+    "amount": 143.01,
+    "isDeposit": false,
+    "category": "Food & Dining"
+  },
+  {
+    "title": "Mehta Suppliers",
+    "date": "2026-02-03",
+    "amount": 2593.31,
+    "isDeposit": true,
+    "category": "Food & Dining"
+  },
+  {
+    "title": "New Hardware",
+    "date": "2026-02-03",
+    "amount": 351.36,
+    "isDeposit": true,
+    "category": "Rent"
+  },
+  {
+    "title": "Chopra Bazaar",
+    "date": "2026-02-03",
+    "amount": 2389.13,
+    "isDeposit": true,
+    "category": "Salary"
+  },
+  {
+    "title": "Nisha Sen",
+    "date": "2026-02-02",
+    "amount": 2090.95,
+    "isDeposit": false,
+    "category": "Transport"
+  },
+  {
+    "title": "Geeta Singh",
+    "date": "2026-02-02",
+    "amount": 1089.44,
+    "isDeposit": false,
+    "category": "Food & Dining"
+  },
+  {
+    "title": "Rekha Khan",
+    "date": "2026-02-02",
+    "amount": 1130.95,
+    "isDeposit": true,
+    "category": "Bills & Utilities"
+  },
+  {
+    "title": "Mehta Hardware",
+    "date": "2026-02-02",
+    "amount": 2053.93,
+    "isDeposit": true,
+    "category": "Food & Dining"
+  },
+  {
+    "title": "Tata Pharmacy",
+    "date": "2026-02-02",
+    "amount": 912.74,
+    "isDeposit": false,
+    "category": "Rent"
+  },
+  {
+    "title": "Shree Foods",
+    "date": "2026-02-01",
+    "amount": 36.65,
+    "isDeposit": true,
+    "category": "Education"
+  },
+  {
+    "title": "Karan Iyer",
+    "date": "2026-02-01",
+    "amount": 45.53,
+    "isDeposit": true,
+    "category": "Salary"
+  },
+  {
+    "title": "Karun Pillai",
+    "date": "2026-02-01",
+    "amount": 224.71,
+    "isDeposit": false,
+    "category": "Bills & Utilities"
+  },
+  {
+    "title": "Star Health Insurance",
+    "date": "2026-02-01",
+    "amount": 1136.46,
+    "isDeposit": true,
+    "category": "Transport"
+  },
+  {
+    "title": "Bose Bazaar",
+    "date": "2026-02-01",
+    "amount": 522.62,
+    "isDeposit": true,
+    "category": "Rent"
+  },
+  {
+    "title": "Darsh Mandal",
+    "date": "2026-02-01",
+    "amount": 27.36,
+    "isDeposit": true,
+    "category": "Salary"
+  },
+  {
+    "title": "Reddy Industries",
+    "date": "2026-01-31",
+    "amount": 2509.33,
+    "isDeposit": true,
+    "category": "Shopping"
+  },
+  {
+    "title": "Flipkart",
+    "date": "2026-01-31",
+    "amount": 1006.85,
+    "isDeposit": true,
+    "category": "Food & Dining"
+  },
+  {
+    "title": "New Hardware",
+    "date": "2026-01-31",
+    "amount": 1218.88,
+    "isDeposit": false,
+    "category": "Food & Dining"
+  },
+  {
+    "title": "SBI",
+    "date": "2026-01-31",
+    "amount": 1251.6,
+    "isDeposit": true,
+    "category": "Transport"
+  },
+  {
+    "title": "Swati Chatterjee",
+    "date": "2026-01-31",
+    "amount": 2007.39,
+    "isDeposit": true,
+    "category": "Food & Dining"
+  },
+  {
+    "title": "Mandal Finance",
+    "date": "2026-01-31",
+    "amount": 1284.03,
+    "isDeposit": true,
+    "category": "Freelance Income"
+  },
+  {
+    "title": "Google Pay",
+    "date": "2026-01-30",
+    "amount": 1346.07,
+    "isDeposit": true,
+    "category": "Food & Dining"
+  },
+  {
+    "title": "Vikram Doshi",
+    "date": "2026-01-30",
+    "amount": 165.18,
+    "isDeposit": true,
+    "category": "Shopping"
+  },
+  {
+    "title": "Shanti Chauhan",
+    "date": "2026-01-30",
+    "amount": 530.87,
+    "isDeposit": false,
+    "category": "Health & Medical"
+  },
+  {
+    "title": "Kavya Sinha",
+    "date": "2026-01-30",
+    "amount": 1682.5,
+    "isDeposit": true,
+    "category": "Investments"
+  },
+  {
+    "title": "Flipkart",
+    "date": "2026-01-29",
+    "amount": 2260.61,
+    "isDeposit": true,
+    "category": "Bills & Utilities"
+  },
+  {
+    "title": "Atharv Ansari",
+    "date": "2026-01-29",
+    "amount": 828.32,
+    "isDeposit": false,
+    "category": "Education"
+  },
+  {
+    "title": "Indane Gas",
+    "date": "2026-01-29",
+    "amount": 2426.94,
+    "isDeposit": true,
+    "category": "Health & Medical"
+  },
+  {
+    "title": "Iyer Services",
+    "date": "2026-01-29",
+    "amount": 691.63,
+    "isDeposit": true,
+    "category": "Subscriptions"
+  },
+  {
+    "title": "Swadeshi Foods",
+    "date": "2026-01-29",
+    "amount": 1063.27,
+    "isDeposit": true,
+    "category": "Education"
+  },
+  {
+    "title": "Sita Birla",
+    "date": "2026-01-28",
+    "amount": 591.77,
+    "isDeposit": false,
+    "category": "Transport"
+  },
+  {
+    "title": "Ali Finance",
+    "date": "2026-01-28",
+    "amount": 779.31,
+    "isDeposit": true,
+    "category": "Shopping"
+  },
+  {
+    "title": "Neha Rao",
+    "date": "2026-01-28",
+    "amount": 2700.12,
+    "isDeposit": true,
+    "category": "Salary"
+  },
+  {
+    "title": "PhonePe",
+    "date": "2026-01-28",
+    "amount": 185.1,
+    "isDeposit": true,
+    "category": "Rent"
+  },
+  {
+    "title": "Singh Traders",
+    "date": "2026-01-28",
+    "amount": 995.97,
+    "isDeposit": false,
+    "category": "Investments"
+  },
+  {
+    "title": "Ghosh Pharmacy",
+    "date": "2026-01-28",
+    "amount": 1060.25,
+    "isDeposit": true,
+    "category": "Transport"
+  },
+  {
+    "title": "Gupta Shop",
+    "date": "2026-01-27",
+    "amount": 1759.33,
+    "isDeposit": false,
+    "category": "Transport"
+  },
+  {
+    "title": "Ali Electronics",
+    "date": "2026-01-27",
+    "amount": 584.12,
+    "isDeposit": true,
+    "category": "Shopping"
+  },
+  {
+    "title": "Deepa Rajput",
+    "date": "2026-01-27",
+    "amount": 707.37,
+    "isDeposit": true,
+    "category": "Shopping"
+  },
+  {
+    "title": "Sethi Suppliers",
+    "date": "2026-01-26",
+    "amount": 99.99,
+    "isDeposit": true,
+    "category": "Rent"
+  },
+  {
+    "title": "Agarwal Pharmacy",
+    "date": "2026-01-26",
+    "amount": 1035.77,
+    "isDeposit": true,
+    "category": "Transport"
+  },
+  {
+    "title": "Shanti Sharma",
+    "date": "2026-01-26",
+    "amount": 733.83,
+    "isDeposit": true,
+    "category": "Travel"
+  },
+  {
+    "title": "Indane Gas",
+    "date": "2026-01-25",
+    "amount": 104.69,
+    "isDeposit": false,
+    "category": "Entertainment"
+  },
+  {
+    "title": "Ayaan Mehta",
+    "date": "2026-01-25",
+    "amount": 86.1,
+    "isDeposit": true,
+    "category": "Rent"
+  },
+  {
+    "title": "Cleartrip",
+    "date": "2026-01-25",
+    "amount": 2118.74,
+    "isDeposit": true,
+    "category": "Bills & Utilities"
+  },
+  {
+    "title": "Wipro Finance",
+    "date": "2026-01-24",
+    "amount": 1781.69,
+    "isDeposit": false,
+    "category": "Food & Dining"
+  },
+  {
+    "title": "Vikram Mandal",
+    "date": "2026-01-24",
+    "amount": 1267.56,
+    "isDeposit": false,
+    "category": "Food & Dining"
+  },
+  {
+    "title": "D-Mart",
+    "date": "2026-01-24",
+    "amount": 210.39,
+    "isDeposit": true,
+    "category": "Education"
+  },
+  {
+    "title": "Divya Oberoi",
+    "date": "2026-01-24",
+    "amount": 2078.09,
+    "isDeposit": false,
+    "category": "Food & Dining"
+  },
+  {
+    "title": "Royal Jewellers",
+    "date": "2026-01-24",
+    "amount": 2128.32,
+    "isDeposit": false,
+    "category": "Rent"
+  },
+  {
+    "title": "Advik Chaudhary",
+    "date": "2026-01-24",
+    "amount": 783.85,
+    "isDeposit": true,
+    "category": "Health & Medical"
+  },
+  {
+    "title": "Oberoi Traders",
+    "date": "2026-01-23",
+    "amount": 2765.26,
+    "isDeposit": true,
+    "category": "Health & Medical"
+  },
+  {
+    "title": "Parikh Distributors",
+    "date": "2026-01-23",
+    "amount": 1457.16,
+    "isDeposit": false,
+    "category": "Food & Dining"
+  },
+  {
+    "title": "Tiwari Works",
+    "date": "2026-01-23",
+    "amount": 1651.43,
+    "isDeposit": false,
+    "category": "Salary"
+  },
+  {
+    "title": "Café Coffee Day",
+    "date": "2026-01-23",
+    "amount": 425.09,
+    "isDeposit": true,
+    "category": "Transport"
+  },
+  {
+    "title": "Kaur Electronics",
+    "date": "2026-01-23",
+    "amount": 551.59,
+    "isDeposit": false,
+    "category": "Freelance Income"
+  },
+  {
+    "title": "Aryan Wadia",
+    "date": "2026-01-23",
+    "amount": 1895.31,
+    "isDeposit": true,
+    "category": "Transport"
+  },
+  {
+    "title": "Arun Sheikh",
+    "date": "2026-01-23",
+    "amount": 1213.05,
+    "isDeposit": false,
+    "category": "Freelance Income"
+  },
+  {
+    "title": "Tarun Chopra",
+    "date": "2026-01-23",
+    "amount": 795.22,
+    "isDeposit": false,
+    "category": "Food & Dining"
+  },
+  {
+    "title": "Aryan Sharma",
+    "date": "2026-01-22",
+    "amount": 192.84,
+    "isDeposit": false,
+    "category": "Shopping"
+  },
+  {
+    "title": "Vivaan Naidu",
+    "date": "2026-01-22",
+    "amount": 1428.67,
+    "isDeposit": true,
+    "category": "Health & Medical"
+  },
+  {
+    "title": "Ramesh Joshi",
+    "date": "2026-01-22",
+    "amount": 101.36,
+    "isDeposit": false,
+    "category": "Entertainment"
+  },
+  {
+    "title": "Ritvik Gandhi",
+    "date": "2026-01-21",
+    "amount": 2834.88,
+    "isDeposit": true,
+    "category": "Food & Dining"
+  },
+  {
+    "title": "More Supermarket",
+    "date": "2026-01-21",
+    "amount": 1085.34,
+    "isDeposit": false,
+    "category": "Bills & Utilities"
+  },
+  {
+    "title": "Suresh Birla",
+    "date": "2026-01-21",
+    "amount": 2637.73,
+    "isDeposit": true,
+    "category": "Bills & Utilities"
+  },
+  {
+    "title": "Harpreet Ansari",
+    "date": "2026-01-21",
+    "amount": 2773.17,
+    "isDeposit": true,
+    "category": "Travel"
+  },
+  {
+    "title": "HP Petrol Pump",
+    "date": "2026-01-20",
+    "amount": 1395.36,
+    "isDeposit": false,
+    "category": "Food & Dining"
+  },
+  {
+    "title": "Vishal Mega Mart",
+    "date": "2026-01-20",
+    "amount": 797.74,
+    "isDeposit": true,
+    "category": "Food & Dining"
+  },
+  {
+    "title": "Vishal Mega Mart",
+    "date": "2026-01-20",
+    "amount": 2942.62,
+    "isDeposit": true,
+    "category": "Transport"
+  },
+  {
+    "title": "Harpreet Qureshi",
+    "date": "2026-01-20",
+    "amount": 2267.52,
+    "isDeposit": false,
+    "category": "Transport"
+  },
+  {
+    "title": "Harpreet Bhatt",
+    "date": "2026-01-20",
+    "amount": 514.21,
+    "isDeposit": true,
+    "category": "Food & Dining"
+  },
+  {
+    "title": "Tanvi Naidu",
+    "date": "2026-01-19",
+    "amount": 623.4,
+    "isDeposit": true,
+    "category": "Rent"
+  },
+  {
+    "title": "BookMyShow",
+    "date": "2026-01-18",
+    "amount": 2206.55,
+    "isDeposit": true,
+    "category": "Salary"
+  },
+  {
+    "title": "Wipro Motors",
+    "date": "2026-01-18",
+    "amount": 803.68,
+    "isDeposit": true,
+    "category": "Education"
+  },
+  {
+    "title": "Shree Automobiles",
+    "date": "2026-01-18",
+    "amount": 2955.81,
+    "isDeposit": false,
+    "category": "Shopping"
+  },
+  {
+    "title": "Mishra Pvt Ltd",
+    "date": "2026-01-18",
+    "amount": 2751.12,
+    "isDeposit": true,
+    "category": "Rent"
+  },
+  {
+    "title": "Kotak Mahindra",
+    "date": "2026-01-17",
+    "amount": 470.97,
+    "isDeposit": true,
+    "category": "Food & Dining"
+  },
+  {
+    "title": "Wipro Mart",
+    "date": "2026-01-17",
+    "amount": 172.88,
+    "isDeposit": true,
+    "category": "Food & Dining"
+  },
+  {
+    "title": "Divya Chopra",
+    "date": "2026-01-17",
+    "amount": 888.94,
+    "isDeposit": true,
+    "category": "Bills & Utilities"
+  },
+  {
+    "title": "Amazon India",
+    "date": "2026-01-17",
+    "amount": 1160.68,
+    "isDeposit": true,
+    "category": "Shopping"
+  },
+  {
+    "title": "Bajaj Finance",
+    "date": "2026-01-17",
+    "amount": 714.05,
+    "isDeposit": false,
+    "category": "Education"
+  },
+  {
+    "title": "Swadeshi Exports",
+    "date": "2026-01-17",
+    "amount": 456.27,
+    "isDeposit": true,
+    "category": "Bills & Utilities"
+  },
+  {
+    "title": "Sethi Logistics",
+    "date": "2026-01-17",
+    "amount": 1563.29,
+    "isDeposit": true,
+    "category": "Salary"
+  },
+  {
+    "title": "Parveen Chaudhary",
+    "date": "2026-01-17",
+    "amount": 173.41,
+    "isDeposit": true,
+    "category": "Food & Dining"
+  },
+  {
+    "title": "Gupta Traders",
+    "date": "2026-01-17",
+    "amount": 676.82,
+    "isDeposit": false,
+    "category": "Shopping"
+  },
+  {
+    "title": "Advaith Chauhan",
+    "date": "2026-01-17",
+    "amount": 342.57,
+    "isDeposit": false,
+    "category": "Bills & Utilities"
+  },
+  {
+    "title": "Ankur Paul",
+    "date": "2026-01-17",
+    "amount": 1965.3,
+    "isDeposit": false,
+    "category": "Food & Dining"
+  },
+  {
+    "title": "Ramesh Sinha",
+    "date": "2026-01-16",
+    "amount": 1150.29,
+    "isDeposit": true,
+    "category": "Entertainment"
+  },
+  {
+    "title": "Meesho",
+    "date": "2026-01-16",
+    "amount": 2463.49,
+    "isDeposit": false,
+    "category": "Entertainment"
+  },
+  {
+    "title": "Sheikh Consultancy",
+    "date": "2026-01-16",
+    "amount": 775.84,
+    "isDeposit": false,
+    "category": "Education"
+  },
+  {
+    "title": "Bharat Enterprises",
+    "date": "2026-01-15",
+    "amount": 1218.73,
+    "isDeposit": false,
+    "category": "Bills & Utilities"
+  },
+  {
+    "title": "Star Textiles",
+    "date": "2026-01-15",
+    "amount": 1768.99,
+    "isDeposit": true,
+    "category": "Salary"
+  },
+  {
+    "title": "Shaurya Mandal",
+    "date": "2026-01-15",
+    "amount": 2538.3,
+    "isDeposit": true,
+    "category": "Shopping"
+  },
+  {
+    "title": "Desai Pharmacy",
+    "date": "2026-01-15",
+    "amount": 1169.22,
+    "isDeposit": true,
+    "category": "Education"
+  },
+  {
+    "title": "Zomato Exports",
+    "date": "2026-01-15",
+    "amount": 2240.01,
+    "isDeposit": true,
+    "category": "Food & Dining"
+  },
+  {
+    "title": "Priya Sinha",
+    "date": "2026-01-15",
+    "amount": 1367.97,
+    "isDeposit": false,
+    "category": "Entertainment"
+  },
+  {
+    "title": "Ayaan Khan",
+    "date": "2026-01-14",
+    "amount": 640.62,
+    "isDeposit": true,
+    "category": "Entertainment"
+  },
+  {
+    "title": "Sai Agency",
+    "date": "2026-01-14",
+    "amount": 1018.02,
+    "isDeposit": false,
+    "category": "Health & Medical"
+  },
+  {
+    "title": "Bhatt Mart",
+    "date": "2026-01-14",
+    "amount": 1983.17,
+    "isDeposit": true,
+    "category": "Food & Dining"
+  },
+  {
+    "title": "Nykaa",
+    "date": "2026-01-14",
+    "amount": 812.99,
+    "isDeposit": false,
+    "category": "Food & Dining"
+  },
+  {
+    "title": "Chopra Pharmacy",
+    "date": "2026-01-14",
+    "amount": 2350.09,
+    "isDeposit": true,
+    "category": "Transport"
+  },
+  {
+    "title": "Flipkart",
+    "date": "2026-01-14",
+    "amount": 579.22,
+    "isDeposit": true,
+    "category": "Transport"
+  },
+  {
+    "title": "Imran Oberoi",
+    "date": "2026-01-13",
+    "amount": 1389.12,
+    "isDeposit": false,
+    "category": "Education"
+  },
+  {
+    "title": "MakeMyTrip",
+    "date": "2026-01-13",
+    "amount": 476.21,
+    "isDeposit": true,
+    "category": "Food & Dining"
+  },
+  {
+    "title": "Rajesh Gupta",
+    "date": "2026-01-13",
+    "amount": 179.11,
+    "isDeposit": false,
+    "category": "Food & Dining"
+  },
+  {
+    "title": "Star Automobiles",
+    "date": "2026-01-13",
+    "amount": 2353.97,
+    "isDeposit": true,
+    "category": "Food & Dining"
+  },
+  {
+    "title": "Uber India",
+    "date": "2026-01-13",
+    "amount": 1078.04,
+    "isDeposit": true,
+    "category": "Entertainment"
+  },
+  {
+    "title": "HDFC Bank",
+    "date": "2026-01-13",
+    "amount": 1554.96,
+    "isDeposit": false,
+    "category": "Food & Dining"
+  },
+  {
+    "title": "HCL Medical",
+    "date": "2026-01-13",
+    "amount": 2126.64,
+    "isDeposit": true,
+    "category": "Health & Medical"
+  },
+  {
+    "title": "Infosys Enterprises",
+    "date": "2026-01-13",
+    "amount": 1570.45,
+    "isDeposit": true,
+    "category": "Food & Dining"
+  },
+  {
+    "title": "Amul Dairy",
+    "date": "2026-01-13",
+    "amount": 2380.87,
+    "isDeposit": false,
+    "category": "Transport"
+  },
+  {
+    "title": "Naidu Enterprises",
+    "date": "2026-01-12",
+    "amount": 1422.23,
+    "isDeposit": false,
+    "category": "Shopping"
+  },
+  {
+    "title": "Thakur Services",
+    "date": "2026-01-12",
+    "amount": 1241.98,
+    "isDeposit": true,
+    "category": "Food & Dining"
+  },
+  {
+    "title": "Vikram Tiwari",
+    "date": "2026-01-12",
+    "amount": 2059.87,
+    "isDeposit": true,
+    "category": "Bills & Utilities"
+  },
+  {
+    "title": "Indane Gas",
+    "date": "2026-01-12",
+    "amount": 859.12,
+    "isDeposit": true,
+    "category": "Investments"
+  },
+  {
+    "title": "Parveen Godrej",
+    "date": "2026-01-12",
+    "amount": 1277.51,
+    "isDeposit": false,
+    "category": "Shopping"
+  },
+  {
+    "title": "Chatterjee Jewellers",
+    "date": "2026-01-11",
+    "amount": 1402.55,
+    "isDeposit": true,
+    "category": "Shopping"
+  },
+  {
+    "title": "Rekha Rao",
+    "date": "2026-01-11",
+    "amount": 1913.09,
+    "isDeposit": false,
+    "category": "Shopping"
+  },
+  {
+    "title": "Shanti Sethi",
+    "date": "2026-01-11",
+    "amount": 32.67,
+    "isDeposit": false,
+    "category": "Education"
+  },
+  {
+    "title": "Cleartrip",
+    "date": "2026-01-11",
+    "amount": 1645.01,
+    "isDeposit": true,
+    "category": "Food & Dining"
+  },
+  {
+    "title": "Vivaan Mondal",
+    "date": "2026-01-11",
+    "amount": 384.57,
+    "isDeposit": false,
+    "category": "Shopping"
+  },
+  {
+    "title": "Karun Godrej",
+    "date": "2026-01-11",
+    "amount": 711.59,
+    "isDeposit": true,
+    "category": "Rent"
+  },
+  {
+    "title": "Infosys Traders",
+    "date": "2026-01-11",
+    "amount": 678.47,
+    "isDeposit": true,
+    "category": "Travel"
+  },
+  {
+    "title": "Sai Finance",
+    "date": "2026-01-10",
+    "amount": 1940.1,
+    "isDeposit": true,
+    "category": "Bills & Utilities"
+  },
+  {
+    "title": "Jai Exports",
+    "date": "2026-01-10",
+    "amount": 1468.05,
+    "isDeposit": true,
+    "category": "Salary"
+  },
+  {
+    "title": "Krishna Chopra",
+    "date": "2026-01-10",
+    "amount": 1575.56,
+    "isDeposit": false,
+    "category": "Subscriptions"
+  },
+  {
+    "title": "Godrej Works",
+    "date": "2026-01-10",
+    "amount": 993.73,
+    "isDeposit": true,
+    "category": "Shopping"
+  },
+  {
+    "title": "Parikh Motors",
+    "date": "2026-01-10",
+    "amount": 1761.9,
+    "isDeposit": true,
+    "category": "Salary"
+  },
+  {
+    "title": "Flipkart",
+    "date": "2026-01-10",
+    "amount": 1742.68,
+    "isDeposit": false,
+    "category": "Health & Medical"
+  },
+  {
+    "title": "Café Coffee Day",
+    "date": "2026-01-10",
+    "amount": 1237.1,
+    "isDeposit": false,
+    "category": "Food & Dining"
+  },
+  {
+    "title": "Ramesh Bose",
+    "date": "2026-01-09",
+    "amount": 1886.6,
+    "isDeposit": true,
+    "category": "Entertainment"
+  },
+  {
+    "title": "Lakshmi Gupta",
+    "date": "2026-01-09",
+    "amount": 873.75,
+    "isDeposit": false,
+    "category": "Shopping"
+  },
+  {
+    "title": "Rohan Reddy",
+    "date": "2026-01-09",
+    "amount": 1774.93,
+    "isDeposit": false,
+    "category": "Bills & Utilities"
+  },
+  {
+    "title": "Amul Dairy",
+    "date": "2026-01-08",
+    "amount": 338.32,
+    "isDeposit": false,
+    "category": "Transport"
+  },
+  {
+    "title": "Haldiram's",
+    "date": "2026-01-08",
+    "amount": 2583.77,
+    "isDeposit": false,
+    "category": "Shopping"
+  },
+  {
+    "title": "Flipkart",
+    "date": "2026-01-08",
+    "amount": 2840.7,
+    "isDeposit": true,
+    "category": "Rent"
+  },
+  {
+    "title": "Bharti Doshi",
+    "date": "2026-01-07",
+    "amount": 1037.45,
+    "isDeposit": false,
+    "category": "Food & Dining"
+  },
+  {
+    "title": "HP Petrol Pump",
+    "date": "2026-01-07",
+    "amount": 335.62,
+    "isDeposit": false,
+    "category": "Health & Medical"
+  },
+  {
+    "title": "Krishna Bhatia",
+    "date": "2026-01-07",
+    "amount": 388.99,
+    "isDeposit": true,
+    "category": "Transport"
+  },
+  {
+    "title": "Aryan Sharma",
+    "date": "2026-01-07",
+    "amount": 1436.57,
+    "isDeposit": true,
+    "category": "Rent"
+  },
+  {
+    "title": "Premium Enterprises",
+    "date": "2026-01-07",
+    "amount": 1095.11,
+    "isDeposit": true,
+    "category": "Shopping"
+  },
+  {
+    "title": "Lakshmi Gupta",
+    "date": "2026-01-07",
+    "amount": 1286.67,
+    "isDeposit": true,
+    "category": "Salary"
+  },
+  {
+    "title": "Bharat Gas",
+    "date": "2026-01-07",
+    "amount": 2880.04,
+    "isDeposit": false,
+    "category": "Shopping"
+  },
+  {
+    "title": "Swiggy",
+    "date": "2026-01-07",
+    "amount": 2978.55,
+    "isDeposit": true,
+    "category": "Food & Dining"
+  },
+  {
+    "title": "Reddy Mart",
+    "date": "2026-01-06",
+    "amount": 2920.6,
+    "isDeposit": true,
+    "category": "Transport"
+  },
+  {
+    "title": "Bharat Gas",
+    "date": "2026-01-06",
+    "amount": 1723.64,
+    "isDeposit": true,
+    "category": "Shopping"
+  },
+  {
+    "title": "Rajesh Birla",
+    "date": "2026-01-06",
+    "amount": 2141.85,
+    "isDeposit": false,
+    "category": "Travel"
+  },
+  {
+    "title": "Shaurya Roy",
+    "date": "2026-01-06",
+    "amount": 2943.72,
+    "isDeposit": false,
+    "category": "Food & Dining"
+  },
+  {
+    "title": "Bharat Store",
+    "date": "2026-01-06",
+    "amount": 2160.15,
+    "isDeposit": false,
+    "category": "Entertainment"
+  },
+  {
+    "title": "Zomato Logistics",
+    "date": "2026-01-06",
+    "amount": 389.07,
+    "isDeposit": true,
+    "category": "Health & Medical"
+  },
+  {
+    "title": "Sheikh Suppliers",
+    "date": "2026-01-05",
+    "amount": 2033.25,
+    "isDeposit": true,
+    "category": "Shopping"
+  },
+  {
+    "title": "Café Coffee Day",
+    "date": "2026-01-05",
+    "amount": 2197.51,
+    "isDeposit": true,
+    "category": "Shopping"
+  },
+  {
+    "title": "Jain Agency",
+    "date": "2026-01-05",
+    "amount": 1344.39,
+    "isDeposit": true,
+    "category": "Food & Dining"
+  }
+]
